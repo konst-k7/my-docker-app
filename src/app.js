@@ -22,7 +22,7 @@ const server = http.createServer((req, res) => {
   fs.appendFileSync(logFilePath, `${new Date().toISOString()} [instance ${instanceId}]: request\n`);
   res.statusCode = 200;
   res.setHeader('Content-Type', 'text/plain; charset=utf-8');
-  res.end(`Hello World from instance ${instanceId}, started at ${createdAt.toISOString()}\n`);
+  res.end(`Hello World from instance ${instanceId}, update from github, started at ${createdAt.toISOString()}\n`);
 });
 
 server.listen(port, '0.0.0.0', () => {
